@@ -11,14 +11,11 @@ DOI: [10.1108/IJQRM-01-2026-0029](https://doi.org/10.1108/IJQRM-01-2026-0029)
 
 ## Contents
 
-This repository contains the annex documents referenced in the above article,
-including supplementary data and tables that support the findings presented.
+This repository contains the annex documents referenced in the above article, including supplementary data and tables that support the findings presented. It is provided 'as is' for no other purpose than to support the article.
 
 ## How to Use
 
-Each file is labelled to correspond with the relevant annex referenced in the
-article. Readers are encouraged to consult the published article alongside
-these materials.
+Each file is independent of Annex A or B referenced in the article.  They represent the overall work taken leading to the research including errors and ommissions. Readers are encouraged to consult the published article alongside these materials.
 
 ## Citation
 
